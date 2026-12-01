@@ -131,7 +131,7 @@ namespace EasyAbp.FileManagement.Migrations
 
                     b.HasIndex("ParentId");
 
-                    b.HasIndex("ParentId", "OwnerUserId", "FileContainerName", "FileName");
+                    b.HasIndex("ParentId", "OwnerUserId", "FileContainerName", "FileType", "FileName");
 
                     b.HasIndex("FileName", "ParentId", "OwnerUserId", "FileContainerName", "TenantId", "SoftDeletionToken")
                         .IsUnique();

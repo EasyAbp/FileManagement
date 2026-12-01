@@ -5,6 +5,7 @@ on:
       - master
       - main
       - release
+      - abp-10.6
 jobs:
   publish:
     runs-on: ubuntu-22.04
